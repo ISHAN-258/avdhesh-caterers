@@ -11,8 +11,8 @@
   --maroon-800:   #521429;
   --maroon-700:   #7A1F30;
   --maroon-600:   #93293A;
-  --terracotta:   #C1613A;
-  --terracotta-d: #A64F2C;
+  --terracotta:   #A34B2A;
+  --terracotta-d: #934424;
   --gold:         #B9873D;
   --gold-soft:    #E4C685;
   --ink:          #2B211D;
@@ -302,3 +302,5 @@ textarea.input { resize: vertical; }
 .mobile-cta__btn--wa { color: #B9F0C4; }
 @media (min-width: 780px) { .mobile-cta { display: none; } }
 @media (max-width: 779px) { .site-footer { padding-bottom: 90px; } body { padding-bottom: 0; } }
+
+@media (max-width: 480px) { .brand__text { font-size: 0.92rem; line-height: 1.2; } }
